@@ -15,9 +15,9 @@
 
 #### ⚡ Stats
 
-I joined GitHub **7** years ago and have since pushed **4270** commits, opened **62** issues, submitted **275** pull requests, and earned **128** stars across **38** personal projects, with contributions to **21** public repositories.
+I joined GitHub **8** years ago and have since pushed **4293** commits, opened **62** issues, submitted **293** pull requests, and earned **128** stars across **39** personal projects, with contributions to **21** public repositories.
 
-I'm currently on a **3**-day commit streak.
+I'm currently on a **4**-day commit streak.
 
 #### 🌀 Projects
 
